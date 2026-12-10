@@ -200,3 +200,30 @@
 .proyectos-card:hover {
   transform: scale(1.02);
 }
+
+.proyectos-imagenes--grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  align-content: start;
+}
+
+.proyectos-imagenes--grid .proyectos-card {
+  height: 400px;
+}
+
+.proyectos-imagenes--grid .proyectos-card img {
+  object-position: top;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1279px) {
+  .proyectos-imagenes--grid .proyectos-card {
+    height: 340px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .proyectos-imagenes--grid .proyectos-card {
+    height: 260px;
+  }
+}

@@ -38,6 +38,76 @@
   color: #e0e0e0;
 }
 
+.contacto-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+}
+
+.contacto-modal.is-open {
+  display: flex;
+}
+
+.contacto-modal-contenido {
+  position: relative;
+  background: #fff;
+  color: #000;
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.contacto-modal-contenido h3 {
+  margin: 0 2rem 0.5rem 0;
+  font-size: 1.6rem;
+  text-align: left;
+}
+
+.contacto-modal-contenido h3::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 5px;
+  margin-top: 8px;
+  background: red;
+}
+
+.contacto-modal-subtitulo {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.contacto-modal-contenido p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  overflow-wrap: break-word;
+}
+
+.contacto-modal-contenido a {
+  color: #000;
+}
+
+.contacto-modal-cerrar {
+  position: absolute;
+  top: 0.5rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: #000;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
 @media screen and (min-width: 768px) and (max-width: 1279px) {
   .main-seccion:last-of-type .glass-card {
     padding: 2rem 0;

@@ -27,10 +27,10 @@
         <p class="header-descripcion">
           Una historia de un desarrollador web y su trabajo.
         </p>
-        <button class="header-boton">
+        <a href="#contacto" class="header-boton">
           <span class="boton-icono"></span>
           Mi contacto
-        </button>
+        </a>
       </div>
     </header>
     <main class="main main-contenido">
@@ -88,46 +88,6 @@
         <div class="proyectos-layout">
           <div class="proyectos-imagenes">
             <div class="proyectos-card">
-              <img src="images/Proyect%20gastos.png" alt="Gestor de Gastos" />
-            </div>
-          </div>
-          <div class="proyectos-texto">
-            <h3>Gestor de Gastos Personales</h3>
-            <p class="proyectos-intro">
-              Administra tu presupuesto y controla tus gastos por categorías.
-            </p>
-            <h4>Descripción general del proyecto</h4>
-            <p>
-              Aplicación web desarrollada con JavaScript Vanilla que permite
-              administrar un presupuesto y registrar gastos por categorías.
-              Calcula automáticamente estadísticas financieras y almacena la
-              información localmente para mantener los datos entre sesiones.
-            </p>
-            <h4>Características</h4>
-            <ul>
-              <li>Asignar presupuesto y registrar nuevos gastos.</li>
-              <li>Eliminar gastos individuales y reiniciar la información.</li>
-              <li>Cálculo automático de gastos totales, promedio, saldo y categorías.</li>
-              <li>Persistencia de datos mediante LocalStorage.</li>
-              <li>Actualización dinámica de la interfaz sin recargar la página.</li>
-            </ul>
-            <h4>Logros clave</h4>
-            <ul>
-              <li>Manipulación dinámica del DOM con Templates HTML.</li>
-              <li>Gestión de eventos con Event Listeners y código modular.</li>
-              <li>Algoritmos para el procesamiento de estadísticas financieras.</li>
-            </ul>
-            <h4>Resumen</h4>
-            <p>
-              Este proyecto refleja mi solidez con JavaScript Vanilla: desde la
-              manipulación del DOM hasta la persistencia y el cálculo de datos
-              en tiempo real.
-            </p>
-          </div>
-        </div>
-        <div class="proyectos-layout">
-          <div class="proyectos-imagenes">
-            <div class="proyectos-card">
               <img src="images/Proyecto%20Mondragon.png" alt="Jesús Mondragón Arquitecto 1" />
             </div>
             <div class="proyectos-card">
@@ -171,7 +131,76 @@
             </p>
           </div>
         </div>
-      </section>
+      <div class="proyectos-layout">
+          <div class="proyectos-imagenes proyectos-imagenes--grid">
+            <div class="proyectos-card">
+              <img
+                src="images/Proyect%20expo%201.png"
+                alt="News Explorer - Pantalla principal con buscador"
+              />
+            </div>
+            <div class="proyectos-card">
+              <img
+                src="images/Proyect%20expo%202.png"
+                alt="News Explorer - Acerca del autor"
+              />
+            </div>
+            <div class="proyectos-card">
+              <img
+                src="images/Proyect%20expo%203.png"
+                alt="News Explorer - Resultados de la búsqueda"
+              />
+            </div>
+            <div class="proyectos-card">
+              <img
+                src="images/Proyect%20expo%204.png"
+                alt="News Explorer - Artículos guardados"
+              />
+            </div>
+            <div class="proyectos-card">
+              <img
+                src="images/Proyect%20expo%205.png"
+                alt="News Explorer - Artículo guardado"
+              />
+            </div>
+          </div>
+          <div class="proyectos-texto">
+            <h3>News Explorer</h3>
+            <p class="proyectos-intro">
+              Busca noticias por tema, guárdalas en tu perfil y gestiónalas.
+            </p>
+            <h4>Descripción general del proyecto</h4>
+            <p>
+              Aplicación web desarrollada con React y Vite que permite buscar
+              noticias por tema consumiendo NewsAPI, guardar artículos en un
+              perfil personal y gestionarlos. Incluye autenticación simulada,
+              modales de inicio de sesión y registro, y una interfaz totalmente
+              responsive.
+            </p>
+            <h4>Características</h4>
+            <ul>
+              <li>Búsqueda de noticias por tema con paginación de resultados.</li>
+              <li>Guardar y eliminar artículos desde cada tarjeta.</li>
+              <li>Página de artículos guardados con encabezado dinámico.</li>
+              <li>Autenticación simulada con modales de login y registro.</li>
+              <li>Diseño responsive de 1, 2 y 3 columnas según la pantalla.</li>
+              <li>Persistencia de datos mediante LocalStorage.</li>
+            </ul>
+            <h4>Logros clave</h4>
+            <ul>
+              <li>Desarrollo de una SPA con React, React Router y Context API.</li>
+              <li>Consumo de la API de NewsAPI con estados de carga y errores.</li>
+              <li>Despliegue en GitHub Pages con GitHub Actions.</li>
+            </ul>
+            <h4>Resumen</h4>
+            <p>
+              Este proyecto muestra mi capacidad para crear aplicaciones React
+              modernas y funcionales, integrando APIs externas, rutas y una
+              experiencia de usuario fluida en cualquier dispositivo.
+            </p>
+          </div>
+        </div>
+        </section>
       // section 2
       <section id="marcos" class="main-seccion">
         <h2>Tecnologías</h2>
@@ -233,7 +262,11 @@
             quieres conectar? Estaré encantado de conocer tus ideas y conversar
             sobre cómo puedo aportar valor.
           </p>
-          <a href="mailto:juan.mondragon@ilb.edu.mx" class="header-boton">
+          <a
+            href="mailto:mondragonpalaciosjuanleon10@gmail.com"
+            class="header-boton"
+            id="contacto-boton"
+          >
             <span class="boton-icono"></span>
             Contactame
           </a>
@@ -243,6 +276,36 @@
     <footer class="footer">
       <p>&copy; 2026 - Footer verde</p>
     </footer>
+
+    <div id="contacto-modal" class="contacto-modal">
+      <div
+        class="contacto-modal-contenido"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="contacto-modal-titulo"
+      >
+        <button
+          id="contacto-modal-cerrar"
+          class="contacto-modal-cerrar"
+          type="button"
+          aria-label="Cerrar"
+        >
+          &times;
+        </button>
+        <h3 id="contacto-modal-titulo">Contacto</h3>
+        <h4 class="contacto-modal-subtitulo">Juan Leon Mondragon Palacios</h4>
+        <p>
+          Correo:
+          <a href="mailto:mondragonpalaciosjuanleon10@gmail.com"
+            >mondragonpalaciosjuanleon10@gmail.com</a
+          >
+        </p>
+        <p>
+          Teléfono:
+          <a href="tel:5619878330">5619878330</a>
+        </p>
+      </div>
+    </div>
 
     <div id="lightbox" class="lightbox">
       <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar">

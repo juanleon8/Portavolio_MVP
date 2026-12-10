@@ -1043,6 +1043,42 @@ if (lightbox) {
   });
 }
 
+const contactoBoton = document.getElementById('contacto-boton');
+const contactoModal = document.getElementById('contacto-modal');
+const contactoModalCerrar = document.getElementById('contacto-modal-cerrar');
+
+function openContactoModal(event) {
+  event.preventDefault();
+  if (!contactoModal) return;
+  contactoModal.classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+  contactoModalCerrar?.focus();
+}
+
+function closeContactoModal() {
+  if (!contactoModal) return;
+  contactoModal.classList.remove('is-open');
+  document.body.style.overflow = '';
+  contactoBoton?.focus();
+}
+
+if (contactoBoton) {
+  contactoBoton.addEventListener('click', openContactoModal);
+}
+
+if (contactoModalCerrar) {
+  contactoModalCerrar.addEventListener('click', closeContactoModal);
+}
+
+if (contactoModal) {
+  contactoModal.addEventListener('click', (event) => {
+    if (event.target === contactoModal) closeContactoModal();
+  });
+}
+
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') closeLightbox();
+  if (event.key === 'Escape') {
+    closeLightbox();
+    closeContactoModal();
+  }
 });

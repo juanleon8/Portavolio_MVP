@@ -115,6 +115,24 @@
   display: block;
 }
 
+.proyecto-boton {
+  align-self: flex-start;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  padding: 0.45rem 1.1rem;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.proyecto-boton:hover {
+  background: linear-gradient(90deg, #feb47b, #ff7e5f);
+}
+
 @media screen and (min-width: 768px) and (max-width: 1279px) {
   .proyectos-layout {
     gap: 2rem;
